@@ -37,6 +37,7 @@ public interface PaymentService {
      * Static helper to build a consistent log prefix or response template.
      */
     static String logPrefix(PaymentRequest r) {
+
         return "[paymentId:" + (r == null ? "-" : r.paymentId) + "]";
     }
 }
