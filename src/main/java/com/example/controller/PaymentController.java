@@ -11,11 +11,11 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api/v1")
-public class CreditCardPaymentController {
+public class PaymentController {
 
        private final PaymentServiceRouter router;
 
-    public CreditCardPaymentController(PaymentServiceRouter router) {
+    public PaymentController(PaymentServiceRouter router) {
         this.router = router;
     }
 

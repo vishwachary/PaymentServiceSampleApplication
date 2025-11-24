@@ -9,4 +9,15 @@ public class PaymentRequest {
     public String userId;
     public double amount;
     public Map<String, String> metadata = new HashMap<>();
+
+    @Override
+    public String toString() {
+        return "PaymentRequest{" +
+                "type=" + type +
+                ", paymentId='" + paymentId + '\'' +
+                ", userId='" + userId + '\'' +
+                ", amount=" + amount +
+                ", metadata=" + metadata +
+                '}';
+    }
 }

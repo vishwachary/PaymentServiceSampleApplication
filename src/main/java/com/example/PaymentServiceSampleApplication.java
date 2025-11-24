@@ -32,7 +32,7 @@ public class PaymentServiceSampleApplication implements CommandLineRunner {
         req.userId = "user-100";
         req.amount = 199.99;
 
-        PaymentResponse res = paymentClient.makePayment(req);
-        System.out.println("[CLIENT] Response: " + res);
+      //  PaymentResponse res = paymentClient.makePayment(req);
+      //  System.out.println("[CLIENT] Response: " + res);
     }
 }
